@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ibond-rate-check"
+version = "0.1.0"
+description = "Offline checker for Series I savings bond inflation and composite rate arithmetic, holding periods, and purchase limits."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+keywords = ["i-bonds", "savings-bonds", "treasury", "cpi", "fixed-income", "validation", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+ibond-rate-check = "ibond_rate_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/ibond-rate-check"
+Repository = "https://github.com/bde-labs/ibond-rate-check"
+Issues = "https://github.com/bde-labs/ibond-rate-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["ibond_rate_check*"]

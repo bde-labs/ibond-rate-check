@@ -1,0 +1,5 @@
+{
+  "cpi": [{"month": "2026-03", "value": "300.000"}, {"month": "2026-09", "value": "306.120"}],
+  "rates": [{"set": "2026-11-01", "fixed": "1.40", "inflation": "2.04", "composite": "5.51"}],
+  "bonds": [{"id": "b1", "owner": "o1", "channel": "electronic", "issue": "2026-03-01", "amount": "2500.00", "periods": [{"start": "2026-09-01", "announced": "2026-05-01"}]}]
+}
